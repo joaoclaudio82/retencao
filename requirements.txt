@@ -1,0 +1,7 @@
+scikit-learn           # Machine learning (regressão logística, RandomForest etc.)
+pandas                 # Manipulação de dados tabulares
+numpy                  # Operações numéricas
+matplotlib             # Visualização de dados (opcional)
+imbalanced-learn       # Técnicas de reamostragem (SMOTE/SMOTENC)
+fastapi                # API web
+uvicorn[standard]      # Servidor ASGI para FastAPI
